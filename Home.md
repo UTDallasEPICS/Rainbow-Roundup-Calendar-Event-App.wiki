@@ -31,30 +31,27 @@ The purpose of the Rainbow Roundup Calendar Event App is to:
 - Enable admins to create, edit, and manage events
 - Offer a streamlined calendar view for all users
 
-### Users/Roles
+## Users/Roles
 
-#### Visitor
+| Role            | Permissions                                                                                      |
+| --------------- | ------------------------------------------------------------------------------------------------ |
+| Visitor         | - View public events on the calendar<br>- Access event details                                   |
+| Registered User | - Log in to view personalized events<br>- RSVP to events<br>- Receive reminders                  |
+| Admin           | - Create, edit, and delete events<br>- View and manage RSVP lists<br>- Moderate event visibility |
+| Super Admin     | - Manage user roles and permissions<br>- Access full analytics<br>- Oversee all event operations |
 
-- View public events on the calendar
-- Access event details
+## User Workflows
 
-#### Registered User
+Each workflow outlines the user experience, including the involved pages.
 
-- Log in to view personalized events
-- RSVP to events
-- Receive event reminders
-
-#### Admin
-
-- Create, edit, and delete events
-- View and manage RSVP lists
-- Moderate events and their visibility
-
-#### Super Admin
-
-- Manage user roles and permissions
-- Access full system analytics
-- Oversee all event operations and moderation
+| Workflow                    | Description                               | Link                                                               |
+| --------------------------- | ----------------------------------------- | ------------------------------------------------------------------ |
+| Visitor Browsing            | View public calendar and event details    | [Visitor Workflow](workflows/Visitor-Workflow.md)                  |
+| Registering and Logging In  | New users sign up and return users log in | [Authentication Workflow](workflows/Authentication-Workflow.md)    |
+| RSVP to an Event            | Search, view, and RSVP to events          | [RSVP Workflow](workflows/RSVP-Workflow.md)                        |
+| Admin Event Management      | Admin creates, edits, deletes events      | [Admin Workflow](workflows/Admin-Workflow.md)                      |
+| Super Admin Role Management | Promote/demote users and view analytics   | [Super Admin Workflow](workflows/Super-Admin-Workflow.md) (_TODO_) |
+| Profile Editing             | Update name, phone, and profile picture   | [Profile Workflow](workflows/Profile-Workflow.md)                  |
 
 ## Functional Requirements
 
@@ -98,9 +95,14 @@ data and graphs goes crazy here
 
 ## Third Party Integrations
 
-- Google Places API
-- Google Calendar API
-- Stripe
+Each integration has its own page describing what is used, how, and why (at a high level).
+
+| Service             | Purpose                                               | Link                                                                      |
+| ------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------- |
+| Google Places API   | For autocompleting event locations                    | [Google Places Integration](third-party/Google-Places-Integration.md)     |
+| Google Calendar API | For syncing event times to Google Calendar            | [Google Calendar Integration](third-party/Google-Calendar-Integration.md) |
+| Stripe              | For donations or paid event features (future support) | [Stripe Integration](third-party/Stripe-Integration.md)                   |
+| AWS S3              | For storing profile pictures                          | [AWS S3 Integration](third-party/AWS-S3-Integration.md)                   |
 
 ## Tech Stack
 
