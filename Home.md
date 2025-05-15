@@ -44,14 +44,14 @@ The purpose of the Rainbow Roundup Calendar Event App is to:
 
 Each workflow outlines the user experience, including the involved pages.
 
-| Workflow                    | Description                               | Link                                                               |
-| --------------------------- | ----------------------------------------- | ------------------------------------------------------------------ |
-| Visitor Browsing            | View public calendar and event details    | [Visitor Workflow](workflows/Visitor-Workflow.md)                  |
-| Registering and Logging In  | New users sign up and return users log in | [Authentication Workflow](workflows/Authentication-Workflow.md)    |
-| RSVP to an Event            | Search, view, and RSVP to events          | [RSVP Workflow](workflows/RSVP-Workflow.md)                        |
-| Admin Event Management      | Admin creates, edits, deletes events      | [Admin Workflow](workflows/Admin-Workflow.md)                      |
-| Super Admin Role Management | Promote/demote users and view analytics   | [Super Admin Workflow](workflows/Super-Admin-Workflow.md) (_TODO_) |
-| Profile Editing             | Update name, phone, and profile picture   | [Profile Workflow](workflows/Profile-Workflow.md)                  |
+| Workflow                    | Description                               | Link                                                                                                                           |
+| --------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Visitor Browsing            | View public calendar and event details    | [Visitor Workflow](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Visitor-Workflow)                  |
+| Registering and Logging In  | New users sign up and return users log in | [Authentication Workflow](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Authentication-Workflow)    |
+| RSVP to an Event            | Search, view, and RSVP to events          | [RSVP Workflow](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/RSVP-Workflow)                        |
+| Admin Event Management      | Admin creates, edits, deletes events      | [Admin Workflow](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Admin-Workflow)                      |
+| Super Admin Role Management | Promote/demote users and view analytics   | [Super Admin Workflow](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Super-Admin-Workflow) (_TODO_) |
+| Profile Editing             | Update name, phone, and profile picture   | [Profile Workflow](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Profile-Workflow)                  |
 
 ## Functional Requirements
 
@@ -97,12 +97,12 @@ data and graphs goes crazy here
 
 Each integration has its own page describing what is used, how, and why (at a high level).
 
-| Service             | Purpose                                               | Link                                                                      |
-| ------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------- |
-| Google Places API   | For autocompleting event locations                    | [Google Places Integration](third-party/Google-Places-Integration.md)     |
-| Google Calendar API | For syncing event times to Google Calendar            | [Google Calendar Integration](third-party/Google-Calendar-Integration.md) |
-| Stripe              | For donations or paid event features (future support) | [Stripe Integration](third-party/Stripe-Integration.md)                   |
-| AWS S3              | For storing profile pictures                          | [AWS S3 Integration](third-party/AWS-S3-Integration.md)                   |
+| Service             | Purpose                                               | Link                                                                                                                                |
+| ------------------- | ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Google Places API   | For autocompleting event locations                    | [Google Places Integration](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Google-Places-Integration)     |
+| Google Calendar API | For syncing event times to Google Calendar            | [Google Calendar Integration](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Google-Calendar-Integration) |
+| Stripe              | For donations or paid event features (future support) | [Stripe Integration](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Stripe-Integration)                   |
+| AWS S3              | For storing profile pictures                          | [AWS S3 Integration](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/AWS-S3-Integration)                   |
 
 ## Tech Stack
 
