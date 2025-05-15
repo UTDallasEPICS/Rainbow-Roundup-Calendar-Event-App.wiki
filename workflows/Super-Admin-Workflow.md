@@ -5,6 +5,9 @@
 - `/admin/userList`
 - `/calendar`
 
+## Todo
+- Access full analytics and insights page and backend for merchandise and events. 
+
 ## Description
 
 Super Admins oversee system-wide operations:
