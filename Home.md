@@ -99,7 +99,7 @@ Each integration has its own page describing what is used, how, and why (at a hi
 
 | Service             | Purpose                                               | Link                                                                                                                                |
 | ------------------- | ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Google Places API   | For autocompleting event locations                    | [Google Places Integration](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Google-Places-Integration)     |
+| Google Places API   | For displaying event locations                    | [Google Places Integration](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Google-Places-Integration)     |
 | Google Calendar API | For syncing event times to Google Calendar            | [Google Calendar Integration](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Google-Calendar-Integration) |
 | Stripe              | For donations or paid event features (future support) | [Stripe Integration](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/Stripe-Integration)                   |
 | AWS S3              | For storing profile pictures                          | [AWS S3 Integration](https://github.com/UTDallasEPICS/Rainbow-Roundup-Calendar-Event-App/wiki/AWS-S3-Integration)                   |
