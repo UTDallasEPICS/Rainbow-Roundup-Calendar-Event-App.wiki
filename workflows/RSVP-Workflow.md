@@ -3,7 +3,8 @@
 ## Pages Involved
 
 - `/`
-- `/event/:id`
+- `/eventsPage`
+- `/calendar`
 
 ## Description
 
