@@ -2,7 +2,10 @@
 
 ## Pages Involve
 
-- `/admin/userList`
+- `/admin/users`
+- `/admin/events`
+- `/admin/merchandise`
+- `/admin/orders`
 - `/calendar`
 
 ## Description
