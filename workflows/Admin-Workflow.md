@@ -4,7 +4,6 @@
 
 - `/admin/userList`
 - `/calendar`
-- `/calendar`
 
 ## Description
 
