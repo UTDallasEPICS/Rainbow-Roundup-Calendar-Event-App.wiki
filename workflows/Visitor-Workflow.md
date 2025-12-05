@@ -2,7 +2,8 @@
 
 ## Pages Involved
 - `/`
-- `/events/:id`
+- `/eventsPage`
+- `/calendar`
 
 ## Description
 Visitors can:
